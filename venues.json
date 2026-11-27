@@ -1,32 +1,38 @@
 {
   "map": {
     "title": "General Windy Map",
-    "url": "https://www.windy.com/?50.566,-2.379,11"
+    "url": "https://www.windy.com/?-3.715,-38.488,11"
   },
   "venues": [
     {
-      "name": "Weymouth - 49ers",
-      "url": "https://www.windy.com/50.547/-2.441?50.526,-2.441,12"
+      "name": "Lanzarote - IQ W",
+      "url": "https://www.windy.com/28.859/-13.820?28.857,-13.803,16"
     },
     {
-      "name": "Vilamoura, Portugal (FX & 470, ILCA 7 BSS&TX)",
-      "url": "https://www.windy.com/37.071/-8.128?37.049,-8.117,13"
+      "name": "Fuerteventura - Kite's",
+      "url": "https://www.windy.com/28.723/-13.840?28.717,-13.831,15"
     },
     {
-      "name": "Fuerte (Kite M & W) & Lanza (IQ W)",
-      "url": "https://www.windy.com/28.757/-13.858?28.725,-13.845,13"
+      "name": "Civitavecchia - IQ M",
+      "url": "https://www.windy.com/42.094/11.792?42.090,11.792,15"
     },
     {
-      "name": "Melbourne, Aus - ILCA 7",
-      "url": "https://www.windy.com/-37.923/144.883?-37.971,144.929,11"      
+      "name": "Cascais - ILCA 6",
+      "url": "https://www.windy.com/38.692/-9.410?38.669,-9.422,13"      
     },
     {
-      "name": "Cascais, Portugal - ILCA 6",
-      "url": "https://www.windy.com/38.682/-9.412?38.630,-9.413,11"      
+      "name": "Aus, Mooloolaba - ILCA 7",
+      "url": "https://www.windy.com/-26.683/153.117?-26.703,153.117,13"      
     },
     {
-      "name": "Cagliari, Italy - Nacra",
-      "url": "https://www.windy.com/39.141/9.159?39.127,9.386,10"      
+      "name": "Napoli, Italy - Nacra",
+      "url": "https://www.windy.com/40.829/14.255?40.819,14.249,13"      
+    },
+    {
+      "name": "Brazil, Fortaleza - Multi Class Worlds",
+      "url": "https://www.windy.com/-3.701/-38.507?-3.752,-38.522,13"      
+    },
+    {
     }
   ]
 }
